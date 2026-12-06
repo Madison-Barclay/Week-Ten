@@ -30,3 +30,5 @@ You are the first student to arrive to the estate, lots of parking to choose fro
 *going out to walk the grounds
 
 Everything after the first choice does not come up.. And I am too impatient to keep trying to code it out, when Twine works just as well in a very user friendly manner. 
+
+Last update - getting my twine game uploaded in github is also complicated, it saves as the lines of code, rather than opening the game... I don't know how to get around this, I have tried a few different ways/
